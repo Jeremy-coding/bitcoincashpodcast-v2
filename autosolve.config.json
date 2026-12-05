@@ -1,0 +1,7 @@
+{
+  "preview": {
+    "command": "npx docusaurus start --port {port} --host :: --no-open",
+    "readyPattern": "running at:.*{port}",
+    "timeoutMs": 90000
+  }
+}
